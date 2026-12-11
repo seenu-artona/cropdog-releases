@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.42",
-  "notes": "Fixed: the crop box can be dragged along the edge of straightened photos, and can no longer leave the photo after the Level slider is moved.",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.42-win/CropDog-1.2.42-win-x64.zip",
-  "size": 189981063,
-  "sha256": "c5321d44c2f8ee895d3495c538f8d521151ba7a4d3c9357e11f0fc28e67478ab",
-  "published": "2026-11-24T00:25:54.593Z"
+  "version": "1.2.43",
+  "notes": "New look: the CropDog logo, a simpler top bar with an account menu, and Settings shows your team. Update notices appear without reopening.",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.43-win/CropDog-1.2.43-win-x64.zip",
+  "size": 190030201,
+  "sha256": "382a655b11c452a34a6a749663cdc2993aa96dccc30e63bd9c73c83a230d5761",
+  "published": "2026-12-11T06:18:45.100Z"
  },
  "latest": {
   "version": "1.2.43",
@@ -16,10 +16,10 @@
   "published": "2026-12-11T06:01:27.926Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.42",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.42-win/CropDog-Setup-1.2.42.exe",
-  "size": 132217136,
-  "sha256": "68220fdec09d536db299af9a40c46da1ce5feefe1fa49434ea1e26799cf206c7",
-  "published": "2026-11-24T00:25:54.593Z"
+  "version": "1.2.43",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.43-win/CropDog-Setup-1.2.43.exe",
+  "size": 132420664,
+  "sha256": "4980e1288beff5aff54de53b04a455eca0bab2a4ac7e28dbc08d5781c12c1419",
+  "published": "2026-12-11T06:18:45.100Z"
  }
 }

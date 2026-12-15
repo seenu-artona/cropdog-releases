@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.43",
-  "notes": "New look: the CropDog logo, a simpler top bar with an account menu, and Settings shows your team. Update notices appear without reopening.",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.43-win/CropDog-1.2.43-win-x64.zip",
-  "size": 190030201,
-  "sha256": "382a655b11c452a34a6a749663cdc2993aa96dccc30e63bd9c73c83a230d5761",
-  "published": "2026-12-11T06:18:45.100Z"
+  "version": "1.2.44",
+  "notes": "Crops now stay on the backdrop reliably and leave room above bows and headbands.",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.44-win/CropDog-1.2.44-win-x64.zip",
+  "size": 190045214,
+  "sha256": "81d2e4105bfb41b42ac2c29de63b9b288d1620e4b2f8d70a2588290c8eaf25ae",
+  "published": "2026-12-15T03:48:27.079Z"
  },
  "latest": {
   "version": "1.2.44",
@@ -16,10 +16,10 @@
   "published": "2026-12-15T03:43:52.296Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.43",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.43-win/CropDog-Setup-1.2.43.exe",
-  "size": 132420664,
-  "sha256": "4980e1288beff5aff54de53b04a455eca0bab2a4ac7e28dbc08d5781c12c1419",
-  "published": "2026-12-11T06:18:45.100Z"
+  "version": "1.2.44",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.44-win/CropDog-Setup-1.2.44.exe",
+  "size": 132429616,
+  "sha256": "66eafbf754aad6bbed29166baf19b6a14cc14b7ee5f4e80316335a947c2be42d",
+  "published": "2026-12-15T03:48:27.079Z"
  }
 }

@@ -1,11 +1,11 @@
 {
  "latestWin": {
-  "version": "1.2.44",
-  "notes": "Crops now stay on the backdrop reliably and leave room above bows and headbands.",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.44-win/CropDog-1.2.44-win-x64.zip",
-  "size": 190045214,
-  "sha256": "81d2e4105bfb41b42ac2c29de63b9b288d1620e4b2f8d70a2588290c8eaf25ae",
-  "published": "2026-12-15T03:48:27.079Z"
+  "version": "1.2.45",
+  "notes": "Crops now look past props like ladders and chairs, so the child stays centered and the room stays out.",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.45-win/CropDog-1.2.45-win-x64.zip",
+  "size": 190048334,
+  "sha256": "a224071d7b7e1a57c63506b9afd0e86a1eeefd666769898953f41721623fffc6",
+  "published": "2026-12-16T02:57:02.604Z"
  },
  "latest": {
   "version": "1.2.45",
@@ -16,10 +16,10 @@
   "published": "2026-12-16T02:17:02.427Z"
  },
  "latestWinInstaller": {
-  "version": "1.2.44",
-  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.44-win/CropDog-Setup-1.2.44.exe",
-  "size": 132429616,
-  "sha256": "66eafbf754aad6bbed29166baf19b6a14cc14b7ee5f4e80316335a947c2be42d",
-  "published": "2026-12-15T03:48:27.079Z"
+  "version": "1.2.45",
+  "url": "https://github.com/seenu-artona/cropdog-releases/releases/download/desktop-v1.2.45-win/CropDog-Setup-1.2.45.exe",
+  "size": 132444760,
+  "sha256": "46710495da9ea7a98b58cf42233a7cc30a01c9da1f3aed22a03364780a64f5d4",
+  "published": "2026-12-16T02:57:02.604Z"
  }
 }
